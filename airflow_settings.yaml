@@ -1,0 +1,30 @@
+airflow:
+  connections:
+    - conn_id: cisat_sql
+      conn_type: mssql
+      conn_host: 134.173.236.23
+      conn_schema: 2025DWFall_William_Qin_DB
+      conn_login: 2025DWFall_William_Qin
+      conn_password: WQDW2025!
+      conn_port: 1433
+    - conn_id: Sakila_DB
+      conn_type: mssql
+      conn_host: 134.173.236.23
+      conn_schema: Sakila_DB
+      conn_login: 2025DWFall_William_Qin
+      conn_password: WQDW2025!
+      conn_port: 1433
+    - conn_id: ist302_sql
+      conn_type: mssql
+      conn_host: 134.173.236.23
+      conn_schema: IST302
+      conn_login: 2025DWFall_William_Qin
+      conn_password: WQDW2025!
+      conn_port: 1433
+  pools:
+    - pool_name:
+      pool_slot:
+      pool_description:
+  variable:
+    - variable_name:
+      variable_value:
